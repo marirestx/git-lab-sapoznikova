@@ -1,5 +1,6 @@
 import math
-#21
+
+
 #1
 print('#1')
 e = float(input('e- '))
@@ -7,6 +8,7 @@ y = float(input('y- '))
 h = float(input('h- '))
 p = e**(y+5.5)+9.1*(h**3)
 print(p)
+
 
 #2
 print('#2')
@@ -16,6 +18,7 @@ x = float(input('x- '))
 d = float(input('d- '))
 q = ((k+2.6*p*(math.sin(k)))**0.5)/(x-(d**3))
 print(q)
+
 
 #3
 print('#3')
@@ -27,6 +30,7 @@ y = math.log(math.e, a)/math.log10(b**3)
 print('y- ',y)
 print('a- ',a)
 print('x- ',x)
+
 
 #4
 print('#4')
