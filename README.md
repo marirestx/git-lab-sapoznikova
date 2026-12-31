@@ -22,5 +22,5 @@
 2026
 
 ##Пройденные курсы:
-Основы Git и GitHub (certificates/1.png)
-Системы контроля версий (GIT) (certificates/2.png)
+- [Основы Git и GitHub](certificates/1.png)
+- [Системы контроля версий (GIT)](certificates/2.png)
