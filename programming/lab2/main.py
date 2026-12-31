@@ -1,9 +1,9 @@
 import random
 
-a =[[random.randint(1,100) for i in range(4)] for j in range(4)]
+p =[[random.randint(1,100) for i in range(4)] for j in range(4)]
 b =[[random.randint(1,100) for i in range(4)] for j in range(4)]
 c =[[random.randint(1,100) for i in range(4)] for j in range(4)]
-d = [a,b,c]
+d = [p,b,c]
 f = open('lab15555.txt', 'w')
 
 for e in d:
@@ -13,9 +13,10 @@ for e in d:
         f.write('\n')
     f.write('\n')
 f.close()
-###
 
-a1 =[]
+
+
+p1 =[]
 b1 = []
 c1 = []
 k =1
@@ -26,13 +27,13 @@ with open('lab15555.txt', 'r') as g:
         else:
             l = [int(x) for x in strr.split()]
             if k == 1:
-                a1.append(l)
+                p1.append(l)
             elif k == 2:
                 b1.append(l)
             elif k == 3:
                 c1.append(l)
 
-d1 = [a1,b1,c1]
+d1 = [p1,b1,c1]
 
 f1 = open('15666.txt', 'w')
 
@@ -44,12 +45,12 @@ for e1 in d1:
     f1.write('\n')
 
 
-###
+
 mas = []
-for o in range(len(a1)):
+for o in range(len(p1)):
     podmas = []
-    for o1 in range(len(a1[o])):
-        s = a1[o][o1] + b1[o][o1] + c1[o][o1]
+    for o1 in range(len(p1[o])):
+        s = p1[o][o1] + b1[o][o1] + c1[o][o1]
         podmas.append(s)
     mas.append(podmas)
 print(mas)
