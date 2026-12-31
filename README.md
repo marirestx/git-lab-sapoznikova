@@ -24,3 +24,4 @@
 ##Пройденные курсы:
 - [Основы Git и GitHub](certificates/1.png)
 - [Системы контроля версий (GIT)](certificates/2.png)
+- [Страница проекта] (https://marirestx.github.io/git-lab-sapoznikova/)
